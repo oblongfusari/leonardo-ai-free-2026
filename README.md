@@ -18,7 +18,7 @@ Leonardo AI Apprentice plan free — unlimited daily tokens, all models, and rea
 
 ## Download
 
-[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/leonardo2)
+[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
